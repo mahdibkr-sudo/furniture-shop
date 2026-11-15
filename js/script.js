@@ -373,14 +373,14 @@ function populateBlogPost() {
   // Dynamic SEO Tags
   const postDesc = `${post.excerpt} - مطالعه کامل راهنمای تخصصی در وبلاگ مبلمان میراکل اصفهان.`;
   updateMetaTag('#metaDescription', 'content', postDesc);
-  updateMetaTag('#canonicalLink', 'href', `https://miraclefurniture.ir/blog-post.html?id=${post.id}`);
+  updateMetaTag('#canonicalLink', 'href', `https://miraclesofa.ir/blog-post.html?id=${post.id}`);
   updateMetaTag('#ogTitle', 'content', postTitle);
   updateMetaTag('#ogDescription', 'content', postDesc);
-  updateMetaTag('#ogUrl', 'content', `https://miraclefurniture.ir/blog-post.html?id=${post.id}`);
-  updateMetaTag('#ogImage', 'content', `https://miraclefurniture.ir/${post.image}`);
+  updateMetaTag('#ogUrl', 'content', `https://miraclesofa.ir/blog-post.html?id=${post.id}`);
+  updateMetaTag('#ogImage', 'content', `https://miraclesofa.ir/${post.image}`);
   updateMetaTag('#twitterTitle', 'content', postTitle);
   updateMetaTag('#twitterDescription', 'content', postDesc);
-  updateMetaTag('#twitterImage', 'content', `https://miraclefurniture.ir/${post.image}`);
+  updateMetaTag('#twitterImage', 'content', `https://miraclesofa.ir/${post.image}`);
 
   // Dynamic Schema.org BlogPosting Update
   const schemaScript = document.getElementById('blogPostSchemaJsonLd');
@@ -390,11 +390,11 @@ function populateBlogPost() {
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": `https://miraclefurniture.ir/blog-post.html?id=${post.id}`
+        "@id": `https://miraclesofa.ir/blog-post.html?id=${post.id}`
       },
       "headline": post.title,
       "image": [
-        `https://miraclefurniture.ir/${post.image}`
+        `https://miraclesofa.ir/${post.image}`
       ],
       "datePublished": "2026-04-10T09:00:00+03:30",
       "dateModified": "2026-11-15T12:00:00+03:30",
@@ -407,7 +407,7 @@ function populateBlogPost() {
         "name": "مبلمان میراکل",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://miraclefurniture.ir/favicon.svg"
+          "url": "https://miraclesofa.ir/favicon.svg"
         }
       },
       "description": post.excerpt
@@ -426,19 +426,19 @@ function populateBlogPost() {
           "@type": "ListItem",
           "position": 1,
           "name": "صفحه اصلی",
-          "item": "https://miraclefurniture.ir/"
+          "item": "https://miraclesofa.ir/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "وبلاگ",
-          "item": "https://miraclefurniture.ir/blog.html"
+          "item": "https://miraclesofa.ir/blog.html"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": post.title,
-          "item": `https://miraclefurniture.ir/blog-post.html?id=${post.id}`
+          "item": `https://miraclesofa.ir/blog-post.html?id=${post.id}`
         }
       ]
     };
@@ -631,14 +631,14 @@ function populateProductDetail(id) {
   const cleanDesc = product.description.replace(/\s+/g, ' ').trim();
   const seoDesc = `${product.name} - ${cleanDesc.slice(0, 140)}... سفارش مستقیم از تولیدی میراکل با ضمانت ۲۴ ماهه کلاف چوب طبیعی.`;
   updateMetaTag('#metaDescription', 'content', seoDesc);
-  updateMetaTag('#canonicalLink', 'href', `https://miraclefurniture.ir/product.html?id=${product.id}`);
+  updateMetaTag('#canonicalLink', 'href', `https://miraclesofa.ir/product.html?id=${product.id}`);
   updateMetaTag('#ogTitle', 'content', pageTitle);
   updateMetaTag('#ogDescription', 'content', seoDesc);
-  updateMetaTag('#ogUrl', 'content', `https://miraclefurniture.ir/product.html?id=${product.id}`);
-  updateMetaTag('#ogImage', 'content', `https://miraclefurniture.ir/${product.images[0]}`);
+  updateMetaTag('#ogUrl', 'content', `https://miraclesofa.ir/product.html?id=${product.id}`);
+  updateMetaTag('#ogImage', 'content', `https://miraclesofa.ir/${product.images[0]}`);
   updateMetaTag('#twitterTitle', 'content', pageTitle);
   updateMetaTag('#twitterDescription', 'content', seoDesc);
-  updateMetaTag('#twitterImage', 'content', `https://miraclefurniture.ir/${product.images[0]}`);
+  updateMetaTag('#twitterImage', 'content', `https://miraclesofa.ir/${product.images[0]}`);
 
   // Dynamic Schema.org Product Update
   const schemaScript = document.getElementById('productSchemaJsonLd');
@@ -648,7 +648,7 @@ function populateProductDetail(id) {
       "@type": "Product",
       "name": product.name,
       "image": [
-        `https://miraclefurniture.ir/${product.images[0]}`
+        `https://miraclesofa.ir/${product.images[0]}`
       ],
       "description": product.description,
       "brand": {
@@ -659,7 +659,7 @@ function populateProductDetail(id) {
       "material": product.material || "چوب طبیعی و پارچه مرغوب",
       "offers": {
         "@type": "Offer",
-        "url": `https://miraclefurniture.ir/product.html?id=${product.id}`,
+        "url": `https://miraclesofa.ir/product.html?id=${product.id}`,
         "priceCurrency": "IRR",
         "price": product.price > 0 ? String(product.price) : "0",
         "availability": "https://schema.org/InStock",
@@ -683,19 +683,19 @@ function populateProductDetail(id) {
           "@type": "ListItem",
           "position": 1,
           "name": "صفحه اصلی",
-          "item": "https://miraclefurniture.ir/"
+          "item": "https://miraclesofa.ir/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "کاتالوگ محصولات",
-          "item": "https://miraclefurniture.ir/index.html#catalog"
+          "item": "https://miraclesofa.ir/index.html#catalog"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": product.name,
-          "item": `https://miraclefurniture.ir/product.html?id=${product.id}`
+          "item": `https://miraclesofa.ir/product.html?id=${product.id}`
         }
       ]
     };

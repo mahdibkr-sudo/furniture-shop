@@ -1,5 +1,5 @@
 # robots.txt for Miracle Furniture (مبلمان میراکل)
-# https://miraclefurniture.ir/
+# https://miraclesofa.ir/
 
 User-agent: *
 Allow: /
@@ -13,4 +13,4 @@ Disallow: /tools/
 Disallow: /.git/
 
 # XML Sitemap Location
-Sitemap: https://miraclefurniture.ir/sitemap.xml
+Sitemap: https://miraclesofa.ir/sitemap.xml

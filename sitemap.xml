@@ -4,12 +4,12 @@
 
     <!-- Homepage -->
     <url>
-        <loc>https://miraclefurniture.ir/</loc>
+        <loc>https://miraclesofa.ir/</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/hero-bg.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/hero-bg.webp</image:loc>
             <image:title>فروشگاه و کارگاه تولیدی مبلمان میراکل اصفهان</image:title>
             <image:caption>طراحی و ساخت انواع مبل راحتی مدرن، مبل ال و میزهای جلو مبلی با چوب طبیعی</image:caption>
         </image:image>
@@ -17,12 +17,12 @@
 
     <!-- Product 1: Mochi Sofa -->
     <url>
-        <loc>https://miraclefurniture.ir/product.html?id=1</loc>
+        <loc>https://miraclesofa.ir/product.html?id=1</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/product-1.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/product-1.webp</image:loc>
             <image:title>مبل راحتی سه نفره مدل موچی میراکل</image:title>
             <image:caption>مبل راحتی موچی با فرم گرد و مینیمال و قابلیت تست آنلاین رنگ پارچه</image:caption>
         </image:image>
@@ -30,12 +30,12 @@
 
     <!-- Product 2: Radis Sofa -->
     <url>
-        <loc>https://miraclefurniture.ir/product.html?id=2</loc>
+        <loc>https://miraclesofa.ir/product.html?id=2</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/product-2.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/product-2.webp</image:loc>
             <image:title>مبل راحتی مدرن مدل رادیس میراکل</image:title>
             <image:caption>مبل راحتی رادیس با طراحی ارگونومیک، نشیمن عمیق و پارچه قابل انتخاب</image:caption>
         </image:image>
@@ -43,12 +43,12 @@
 
     <!-- Product 3: L-Tanish Sectional -->
     <url>
-        <loc>https://miraclefurniture.ir/product.html?id=3</loc>
+        <loc>https://miraclesofa.ir/product.html?id=3</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/product-3.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/product-3.webp</image:loc>
             <image:title>مبل راحتی مدل ال تانیش شزلون‌دار میراکل</image:title>
             <image:caption>ست مبل ال تانیش با پایه و نوار چوبی طبیعی و نشیمن‌های نرم</image:caption>
         </image:image>
@@ -56,12 +56,12 @@
 
     <!-- Product 4: Luna Coffee Table -->
     <url>
-        <loc>https://miraclefurniture.ir/product.html?id=4</loc>
+        <loc>https://miraclesofa.ir/product.html?id=4</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/table-1.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/table-1.webp</image:loc>
             <image:title>میز جلو مبلی چوبی مدرن مدل لونا</image:title>
             <image:caption>میز جلو مبلی گرد چوبی با فرم‌های لایه‌ای و چوب نراد طبیعی</image:caption>
         </image:image>
@@ -69,12 +69,12 @@
 
     <!-- Product 5: Rema Coffee Table -->
     <url>
-        <loc>https://miraclefurniture.ir/product.html?id=5</loc>
+        <loc>https://miraclesofa.ir/product.html?id=5</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/table-2.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/table-2.webp</image:loc>
             <image:title>میز جلو مبلی و عثمانی پارچه‌ای مدل رما</image:title>
             <image:caption>ترکیب شیک میز گرد چوبی و پاف عثمانی پارچه‌ای مدرن</image:caption>
         </image:image>
@@ -82,12 +82,12 @@
 
     <!-- Product 6: Euphoria Sofa -->
     <url>
-        <loc>https://miraclefurniture.ir/product.html?id=6</loc>
+        <loc>https://miraclesofa.ir/product.html?id=6</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/product-4.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/product-4.webp</image:loc>
             <image:title>مبل راحتی مینیمال مدل ایفوریا با شزلون</image:title>
             <image:caption>مبل مینیمال ایفوریا با کوسن‌های بزرگ و پایه‌های چوب طبیعی</image:caption>
         </image:image>
@@ -95,12 +95,12 @@
 
     <!-- Product 7: Mochi Single Armchair -->
     <url>
-        <loc>https://miraclefurniture.ir/product.html?id=7</loc>
+        <loc>https://miraclesofa.ir/product.html?id=7</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/product-5.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/product-5.webp</image:loc>
             <image:title>مبل تک‌نفره گردون ست موچی</image:title>
             <image:caption>مبل تکی مدرن با قابلیت چرخش ۳۶۰ درجه و نشیمن ارگونومیک</image:caption>
         </image:image>
@@ -108,12 +108,12 @@
 
     <!-- Product 8: L-Tanish Single Armchair -->
     <url>
-        <loc>https://miraclefurniture.ir/product.html?id=8</loc>
+        <loc>https://miraclesofa.ir/product.html?id=8</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/product-6.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/product-6.webp</image:loc>
             <image:title>مبل تک‌نفره ست ال تانیش</image:title>
             <image:caption>صندلی تک‌نفره راحتی ست ال تانیش با کلاف چوب طبیعی و پارچه مرغوب</image:caption>
         </image:image>
@@ -121,7 +121,7 @@
 
     <!-- Blog Listing Page -->
     <url>
-        <loc>https://miraclefurniture.ir/blog.html</loc>
+        <loc>https://miraclesofa.ir/blog.html</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
@@ -129,55 +129,55 @@
 
     <!-- Blog Post 1 -->
     <url>
-        <loc>https://miraclefurniture.ir/blog-post.html?id=1</loc>
+        <loc>https://miraclesofa.ir/blog-post.html?id=1</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/blog-1.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/blog-1.webp</image:loc>
             <image:title>راهنمای جامع انتخاب مبلمان مناسب برای خانه کوچک</image:title>
         </image:image>
     </url>
 
     <!-- Blog Post 2 -->
     <url>
-        <loc>https://miraclefurniture.ir/blog-post.html?id=2</loc>
+        <loc>https://miraclesofa.ir/blog-post.html?id=2</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/blog-2.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/blog-2.webp</image:loc>
             <image:title>چگونه رنگ پارچه مبل را با دکوراسیون هماهنگ کنیم؟</image:title>
         </image:image>
     </url>
 
     <!-- Blog Post 3 -->
     <url>
-        <loc>https://miraclefurniture.ir/blog-post.html?id=3</loc>
+        <loc>https://miraclesofa.ir/blog-post.html?id=3</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/blog-3.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/blog-3.webp</image:loc>
             <image:title>مراقبت و نگهداری از مبلمان چوبی و پارچه‌ای</image:title>
         </image:image>
     </url>
 
     <!-- Blog Post 4 -->
     <url>
-        <loc>https://miraclefurniture.ir/blog-post.html?id=4</loc>
+        <loc>https://miraclesofa.ir/blog-post.html?id=4</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
         <image:image>
-            <image:loc>https://miraclefurniture.ir/images/blog-4.webp</image:loc>
+            <image:loc>https://miraclesofa.ir/images/blog-4.webp</image:loc>
             <image:title>میز جلو مبلی؛ قلب تپنده پذیرایی شما</image:title>
         </image:image>
     </url>
 
     <!-- Contact Us Page -->
     <url>
-        <loc>https://miraclefurniture.ir/contact.html</loc>
+        <loc>https://miraclesofa.ir/contact.html</loc>
         <lastmod>2026-11-15</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
