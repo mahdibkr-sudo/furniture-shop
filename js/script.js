@@ -285,6 +285,11 @@ function renderElement(tag, attrs = {}, ...children) {
   return el;
 }
 
+function updateMetaTag(selector, attr, value) {
+  const el = document.querySelector(selector);
+  if (el) el.setAttribute(attr, value);
+}
+
 /* ==============================
    1. Populate Catalog Page (index.html)
    ============================== */
@@ -362,7 +367,83 @@ function populateBlogPost() {
   const id = parseInt(urlParams.get('id'), 10) || 1;
   const post = blogPosts.find(p => p.id === id) || blogPosts[0];
 
-  document.title = `${post.title} | وبلاگ مبلمان میراکل`;
+  const postTitle = `${post.title} | مجله تخصصی دکوراسیون مبلمان میراکل`;
+  document.title = postTitle;
+
+  // Dynamic SEO Tags
+  const postDesc = `${post.excerpt} - مطالعه کامل راهنمای تخصصی در وبلاگ مبلمان میراکل اصفهان.`;
+  updateMetaTag('#metaDescription', 'content', postDesc);
+  updateMetaTag('#canonicalLink', 'href', `https://miraclefurniture.ir/blog-post.html?id=${post.id}`);
+  updateMetaTag('#ogTitle', 'content', postTitle);
+  updateMetaTag('#ogDescription', 'content', postDesc);
+  updateMetaTag('#ogUrl', 'content', `https://miraclefurniture.ir/blog-post.html?id=${post.id}`);
+  updateMetaTag('#ogImage', 'content', `https://miraclefurniture.ir/${post.image}`);
+  updateMetaTag('#twitterTitle', 'content', postTitle);
+  updateMetaTag('#twitterDescription', 'content', postDesc);
+  updateMetaTag('#twitterImage', 'content', `https://miraclefurniture.ir/${post.image}`);
+
+  // Dynamic Schema.org BlogPosting Update
+  const schemaScript = document.getElementById('blogPostSchemaJsonLd');
+  if (schemaScript) {
+    const blogSchema = {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": `https://miraclefurniture.ir/blog-post.html?id=${post.id}`
+      },
+      "headline": post.title,
+      "image": [
+        `https://miraclefurniture.ir/${post.image}`
+      ],
+      "datePublished": "2026-04-10T09:00:00+03:30",
+      "dateModified": "2026-11-15T12:00:00+03:30",
+      "author": {
+        "@type": "Person",
+        "name": post.author || "تیم تحریریه میراکل"
+      },
+      "publisher": {
+        "@type": "FurnitureStore",
+        "name": "مبلمان میراکل",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://miraclefurniture.ir/favicon.svg"
+        }
+      },
+      "description": post.excerpt
+    };
+    schemaScript.textContent = JSON.stringify(blogSchema, null, 2);
+  }
+
+  // Dynamic Schema.org BreadcrumbList Update
+  const breadcrumbScript = document.getElementById('breadcrumbSchemaJsonLd');
+  if (breadcrumbScript) {
+    const breadcrumbSchema = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "صفحه اصلی",
+          "item": "https://miraclefurniture.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "وبلاگ",
+          "item": "https://miraclefurniture.ir/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": post.title,
+          "item": `https://miraclefurniture.ir/blog-post.html?id=${post.id}`
+        }
+      ]
+    };
+    breadcrumbScript.textContent = JSON.stringify(breadcrumbSchema, null, 2);
+  }
 
   // Fill hero elements
   const breadcrumbTitle = document.getElementById('postBreadcrumbTitle');
@@ -382,7 +463,7 @@ function populateBlogPost() {
   const imgEl = document.getElementById('postImage');
   if (imgEl) {
     imgEl.src = post.image;
-    imgEl.alt = post.title;
+    imgEl.alt = `${post.title} - مجله دکوراسیون مبلمان میراکل`;
   }
 
   // Fill main content
@@ -538,11 +619,88 @@ function populateProductDetail(id) {
   if (!product) return;
 
   // Title & breadcrumb
+  const pageTitle = `${product.name} با قابلیت تست زنده رنگ پارچه | مبلمان میراکل`;
+  document.title = pageTitle;
+
   const titleEl = document.getElementById('productTitle');
   if (titleEl) titleEl.textContent = product.name;
   const breadcrumbEl = document.getElementById('productBreadcrumbTitle');
   if (breadcrumbEl) breadcrumbEl.textContent = product.name;
-  document.title = `${product.name} | مبلمان میراکل`;
+
+  // Dynamic SEO Metadata
+  const cleanDesc = product.description.replace(/\s+/g, ' ').trim();
+  const seoDesc = `${product.name} - ${cleanDesc.slice(0, 140)}... سفارش مستقیم از تولیدی میراکل با ضمانت ۲۴ ماهه کلاف چوب طبیعی.`;
+  updateMetaTag('#metaDescription', 'content', seoDesc);
+  updateMetaTag('#canonicalLink', 'href', `https://miraclefurniture.ir/product.html?id=${product.id}`);
+  updateMetaTag('#ogTitle', 'content', pageTitle);
+  updateMetaTag('#ogDescription', 'content', seoDesc);
+  updateMetaTag('#ogUrl', 'content', `https://miraclefurniture.ir/product.html?id=${product.id}`);
+  updateMetaTag('#ogImage', 'content', `https://miraclefurniture.ir/${product.images[0]}`);
+  updateMetaTag('#twitterTitle', 'content', pageTitle);
+  updateMetaTag('#twitterDescription', 'content', seoDesc);
+  updateMetaTag('#twitterImage', 'content', `https://miraclefurniture.ir/${product.images[0]}`);
+
+  // Dynamic Schema.org Product Update
+  const schemaScript = document.getElementById('productSchemaJsonLd');
+  if (schemaScript) {
+    const productSchema = {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": product.name,
+      "image": [
+        `https://miraclefurniture.ir/${product.images[0]}`
+      ],
+      "description": product.description,
+      "brand": {
+        "@type": "Brand",
+        "name": "مبلمان میراکل"
+      },
+      "category": product.category,
+      "material": product.material || "چوب طبیعی و پارچه مرغوب",
+      "offers": {
+        "@type": "Offer",
+        "url": `https://miraclefurniture.ir/product.html?id=${product.id}`,
+        "priceCurrency": "IRR",
+        "price": product.price > 0 ? String(product.price) : "0",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@type": "FurnitureStore",
+          "name": "مبلمان میراکل"
+        }
+      }
+    };
+    schemaScript.textContent = JSON.stringify(productSchema, null, 2);
+  }
+
+  // Dynamic Schema.org BreadcrumbList Update
+  const breadcrumbScript = document.getElementById('breadcrumbSchemaJsonLd');
+  if (breadcrumbScript) {
+    const breadcrumbSchema = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "صفحه اصلی",
+          "item": "https://miraclefurniture.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "کاتالوگ محصولات",
+          "item": "https://miraclefurniture.ir/index.html#catalog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": product.name,
+          "item": `https://miraclefurniture.ir/product.html?id=${product.id}`
+        }
+      ]
+    };
+    breadcrumbScript.textContent = JSON.stringify(breadcrumbSchema, null, 2);
+  }
 
   // Category
   const categoryEl = document.getElementById('productCategory');
@@ -556,7 +714,7 @@ function populateProductDetail(id) {
   const mainImg = document.getElementById('mainImage');
   if (mainImg) {
     mainImg.src = product.images[0];
-    mainImg.alt = product.name;
+    mainImg.alt = `${product.name} با قابلیت سفارشی‌سازی رنگ پارچه - مبلمان میراکل`;
   }
 
   // Thumbnails
