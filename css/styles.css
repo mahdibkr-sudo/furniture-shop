@@ -1,4 +1,39 @@
-@import url('fonts.css');
+/* ===== Embedded Local Fonts (Zero @import waterfall) ===== */
+@font-face {
+    font-family: 'Markazi Text';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url(/fonts/markazitext-arabic.woff2) format('woff2');
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+
+@font-face {
+    font-family: 'Markazi Text';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url(/fonts/markazitext-latin.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url(/fonts/vazirmatn-arabic.woff2) format('woff2');
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url(/fonts/vazirmatn-latin.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
 /* ===== CSS Variables - Light Brown Theme ===== */
 :root {
@@ -1555,7 +1590,7 @@ body {
 
 /* ===== Blog Post Page ===== */
 .blog-post-hero {
-    padding: var(--space-2xl) 0;
+    padding: 120px 0 var(--space-2xl);
     background: var(--brown-100);
 }
 
@@ -1761,7 +1796,7 @@ body {
 
 /* ===== About Page ===== */
 .about-hero {
-    padding: var(--space-2xl) 0;
+    padding: 120px 0 var(--space-2xl);
     background: var(--gradient-hero);
     text-align: center;
 }
@@ -2168,6 +2203,8 @@ body {
 
     .product-hero,
     .blog-hero,
+    .blog-post-hero,
+    .about-hero,
     .contact-hero {
         padding-top: 135px;
     }
@@ -2372,4 +2409,296 @@ body {
 .skeleton-image {
     aspect-ratio: 4 / 3;
     border-radius: var(--radius-lg);
+}
+
+/* ===== SEO, Performance & UX Enhancements ===== */
+.catalog,
+.coffee-tables,
+.blog-preview,
+.seo-guide-section,
+.cta,
+.footer {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 600px;
+}
+
+.product-card-image-link,
+.blog-card-image-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+}
+
+.product-card-title a,
+.blog-card-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.product-card-title a:hover,
+.blog-card-title a:hover {
+    color: var(--brown-600);
+}
+
+.blog-post-content a {
+    color: var(--brown-700);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: var(--brown-300);
+    transition: color var(--transition-fast), text-decoration-color var(--transition-fast);
+}
+
+.blog-post-content a:hover {
+    color: var(--brown-900);
+    text-decoration-color: var(--brown-700);
+}
+
+/* Native Zero-JS Accessible FAQ Accordion */
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: #FFFFFF;
+    border: 1px solid var(--brown-200);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.faq-item[open],
+.faq-item.active {
+    border-color: var(--brown-400);
+    box-shadow: var(--shadow-md);
+}
+
+.faq-question {
+    list-style: none;
+    cursor: pointer;
+    padding: 1.15rem 1.4rem;
+    font-family: var(--font-primary);
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--brown-900);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    user-select: none;
+}
+
+.faq-question::-webkit-details-marker {
+    display: none;
+}
+
+.faq-question::after {
+    content: '+';
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--brown-600);
+    line-height: 1;
+    flex-shrink: 0;
+    transition: transform var(--transition-fast);
+}
+
+.faq-item[open] .faq-question::after,
+.faq-item.active .faq-question::after {
+    content: '−';
+    color: var(--brown-800);
+}
+
+.faq-answer {
+    padding: 0 1.4rem 1.25rem;
+    color: var(--brown-700);
+    line-height: 1.85;
+    font-size: 0.96rem;
+}
+
+/* Homepage SEO Guide & Trust Section */
+.seo-guide-section {
+    background: var(--brown-100);
+}
+
+.seo-guide-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: var(--space-lg);
+    margin-bottom: var(--space-xl);
+}
+
+.seo-guide-card {
+    background: #FFFFFF;
+    border: 1px solid var(--brown-200);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.seo-guide-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--brown-900);
+    margin-bottom: var(--space-xs);
+}
+
+.seo-guide-card p {
+    color: var(--brown-700);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.seo-guide-copy {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid var(--brown-200);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+}
+
+.seo-guide-copy p {
+    color: var(--brown-700);
+    line-height: 1.9;
+    margin-bottom: var(--space-md);
+}
+
+.seo-guide-copy p:last-child {
+    margin-bottom: 0;
+}
+
+/* Product Warranty & Related Products */
+.product-trust-badges {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: var(--space-sm);
+    margin: var(--space-lg) 0;
+}
+
+.product-trust-badge {
+    background: #FFFFFF;
+    border: 1px solid var(--brown-200);
+    border-radius: var(--radius-md);
+    padding: 0.85rem 1rem;
+    font-size: 0.88rem;
+    color: var(--brown-800);
+    font-weight: 600;
+    text-align: center;
+}
+
+.related-products {
+    background: var(--brown-100);
+}
+
+/* Policy / Legal / 404 Pages */
+.policy-content {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: var(--space-2xl) var(--space-md);
+}
+
+.policy-card {
+    background: #FFFFFF;
+    border: 1px solid var(--brown-200);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    margin-bottom: var(--space-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.policy-card h2 {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    color: var(--brown-900);
+    margin-bottom: var(--space-md);
+}
+
+.policy-card p,
+.policy-card li {
+    color: var(--brown-700);
+    line-height: 1.9;
+}
+
+.policy-card ul {
+    padding-right: var(--space-lg);
+    margin-top: var(--space-sm);
+}
+
+.error-page {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 140px var(--space-md) var(--space-2xl);
+    background: var(--gradient-hero);
+}
+
+.error-code {
+    font-family: var(--font-heading);
+    font-size: clamp(4.5rem, 12vw, 8rem);
+    font-weight: 800;
+    line-height: 1;
+    color: var(--brown-700);
+    margin-bottom: var(--space-sm);
+}
+
+.product-gallery.single-image {
+    grid-template-columns: 1fr;
+    max-width: 820px;
+    margin: 0 auto var(--space-xl);
+}
+
+.product-specs-heading {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--brown-800);
+    margin-bottom: var(--space-lg);
+}
+
+.cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+    justify-content: center;
+}
+
+.contact-card {
+    background: var(--gradient-card);
+    border: 1px solid var(--brown-200);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--space-md);
+}
+
+.contact-card h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 3.5vw, 2rem);
+    color: var(--brown-900);
+    margin-bottom: var(--space-xs);
+}
+
+.contact-card p {
+    color: var(--brown-700);
+    line-height: 1.85;
+}
+
+.contact-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    margin-top: var(--space-xs);
 }

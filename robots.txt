@@ -3,14 +3,7 @@
 
 User-agent: *
 Allow: /
-Allow: /css/
-Allow: /js/
-Allow: /images/
-Allow: /fonts/
-
-# Disallow internal development tools and temporary scripts
 Disallow: /tools/
 Disallow: /.git/
 
-# XML Sitemap Location
 Sitemap: https://miraclesofa.ir/sitemap.xml
